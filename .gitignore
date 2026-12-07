@@ -15,3 +15,7 @@ webapp/dist/
 native/target/
 native/gen/
 *.mcpb
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
